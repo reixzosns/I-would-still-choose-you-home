@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I'd still choose you - Riez Matthieu</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #ff8888 0%, #ff5252 100%);
+      color: #fff;
+      min-height: 100vh;
+      position: relative;
+    }
+    .hearts {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .heart {
+      position: absolute;
+      width: 40px; height: 40px;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Heart_coraz%C3%B3n.svg/1200px-Heart_coraz%C3%B3n.svg.png') no-repeat center/contain;
+      opacity: 0.2;
+      animation: float 8s infinite linear;
+    }
+    @keyframes float {
+      0% {transform: translateY(0);}
+      100% {transform: translateY(-100vh);}
+    }
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 48px 20px 0px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.2em;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 8px #e53935;
+    }
+    h2 {
+      font-size: 1.3em;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      color: #ffeaea;
+    }
+    ul.expectations {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 2em;
+    }
+    ul.expectations li {
+      margin: 1em 0;
+      padding: 1em;
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      font-size: 1.1em;
+      box-shadow: 0 1px 8px #e57373;
+      line-height: 1.5em;
+      position: relative;
+    }
+    .payment-note {
+      background: rgba(255,255,255,0.07);
+      color: #fff;
+      font-size: 1.15em;
+      border-radius: 12px;
+      padding: 1em;
+      margin: 2em auto 1em auto;
+      display: inline-block;
+      box-shadow: 0 1px 8px #e57373;
+    }
+    .contacts {
+      margin: 1em 0;
+      display: flex;
+      justify-content: center;
+      gap: 1.5em;
+      font-size: 1.1em;
+    }
+    .contacts a {
+      color: #fff;
+      text-decoration: none;
+      background: #e53935;
+      padding: 0.5em 1.2em;
+      border-radius: 20px;
+      box-shadow: 0 2px 4px #b71c1c;
+      transition: background 0.2s;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+    }
+    .contacts a:hover {
+      background: #ff1744;
+    }
+    .product-preview {
+      margin: 2em 0 1.5em 0;
+      background: rgba(255,255,255,0.05);
+      padding: 1.5em 0;
+      border-radius: 18px;
+      box-shadow: 0 1px 10px #e57373;
+    }
+    .product-preview iframe {
+      width: 100%;
+      height: 480px;
+      border: none;
+      border-radius: 16px;
+      background: #fff;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.6em; }
+      .product-preview iframe { height: 340px; }
+      .container { padding-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Decorative floating hearts -->
+  <div class="hearts">
+    <div class="heart" style="left:10%;animation-delay:0s;"></div>
+    <div class="heart" style="left:25%;animation-delay:2s;"></div>
+    <div class="heart" style="left:40%;animation-delay:4s;"></div>
+    <div class="heart" style="left:60%;animation-delay:1.5s;"></div>
+    <div class="heart" style="left:80%;animation-delay:3s;"></div>
+  </div>
+  <div class="container">
+    <h1>I'd still choose you<br><span style="font-size:0.5em;">Riez Matthieu</span></h1>
+    <h2>What to expect from this product:</h2>
+    <ul class="expectations">
+      <li>Experience a heartfelt journey through love, longing, and devotion.</li>
+      <li>Discover beautifully written passages that celebrate the feeling of choosing someone, over and over again.</li>
+      <li>Reconnect with your own emotions or share meaningful moments with someone special.</li>
+      <li>Enjoy a digital book crafted to evoke romance, sentiment, and authentic connection.</li>
+      <li>Perfect for lovers, dreamers, and anyone who believes in lasting love.</li>
+    </ul>
+    <div class="payment-note">
+      Pay directly to Riez Matthieu.
+    </div>
+    <div class="contacts">
+      <a href="https://www.facebook.com/riez.matthieu" target="_blank" title="Facebook">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" width="20" height="20" alt="FB"> Facebook
+      </a>
+      <a href="https://www.instagram.com/rmatthieu._/" target="_blank" title="Instagram">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="20" height="20" alt="IG"> Instagram
+      </a>
+    </div>
+    <div class="product-preview">
+      <h2 style="margin-bottom:1em;color:#ffcdd2;">Preview the product:</h2>
+      <iframe src="https://reixzosns.github.io/ISCY-product-ver/" title="I'd still choose you product preview"></iframe>
+    </div>
+  </div>
+</body>
+</html>
